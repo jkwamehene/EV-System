@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Verified Global E-Transport</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in { animation: fadeIn 0.6s ease-out; }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header/Navigation -->
+    <header class="bg-gray-800 text-white py-5 px-10 rounded-lg mx-10 mt-10 sticky top-0 z-50 shadow-lg">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <!-- Logo Placeholder -->
+                <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center">
+                    <span class="text-2xl">🚗</span>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold">VERIFIED GLOBAL E-TRANSPORT</h1>
+                    <p class="text-xs text-gray-400">veritransgh.com</p>
+                </div>
+            </div>
+            <nav class="flex gap-6 text-sm">
+                <a href="#home" class="hover:text-blue-400 transition">Home</a>
+                <a href="#about" class="hover:text-blue-400 transition">About</a>
+                <a href="#apps" class="hover:text-blue-400 transition">Products/Apps</a>
+                <a href="#ev-hub" class="hover:text-blue-400 transition">EV Hub</a>
+                <a href="#news" class="hover:text-blue-400 transition">EV News</a>
+                  <a href="#news" class="hover:text-blue-400 transition">EV Database</a>
+                <a href="#resources" class="hover:text-blue-400 transition">Resources</a>
+                <a href="admin.html" class="hover:text-blue-400 transition">Admin</a>
+                <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-r from-blue-50 to-blue-100 border-2 border-blue-400 rounded-lg mx-10 mt-10 py-20 text-center fade-in">
+        <h2 class="text-5xl font-bold text-gray-800 mb-4">Driving Africa's Digital and</h2>
+        <h2 class="text-5xl font-bold text-gray-800 mb-6">Clean Mobility Future</h2>
+        <p class="text-xl text-gray-600 mb-8 max-w-4xl mx-auto">
+            We build modern digital systems that power smart decision-making, efficient operations, and sustainable mobility. 
+            Explore our innovative apps, dashboards, and the first comprehensive EV Management Hub tailored for Africa.
+        </p>
+        <div class="flex gap-4 justify-center">
+            <a href="#ev-hub" class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold hover:bg-green-700 transition text-lg">
+                Explore EV Hub →
+            </a>
+            <a href="#apps" class="bg-blue-600 text-white px-8 py-4 rounded-lg font-bold hover:bg-blue-700 transition text-lg">
+                Download Apps →
+            </a>
+        </div>
+    </section>
+
+    <!-- Business Overview -->
+    <section id="about" class="mx-10 mt-16">
+        <h3 class="text-3xl font-bold text-gray-800 mb-6 text-center">About Our Platform</h3>
+        <div class="bg-gray-100 border-2 border-gray-400 rounded-lg p-10 text-center">
+            <p class="text-lg text-gray-800 mb-4">
+                <strong>Verified Global E-Transport (VGET)</strong> is pioneering Africa's transition to clean, sustainable mobility through innovative digital solutions.
+            </p>
+            <p class="text-lg text-gray-600">
+                We develop comprehensive digital platforms that serve passengers, drivers, fleet operators, and electric vehicle users across Ghana and throughout Africa. 
+                Access EV data, case studies, charging station information, maintenance insights, and carbon calculators designed to guide Africa's EV transition.
+            </p>
+        </div>
+    </section>
+
+    <!-- Featured Apps Section - Bus Transportation System -->
+    <section id="apps" class="mx-10 mt-16">
+        <div class="text-center mb-10">
+            <h3 class="text-4xl font-bold text-gray-800 mb-3">Bus Transportation System Apps</h3>
+            <p class="text-lg text-gray-600">Download our comprehensive suite of transportation management applications</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- App 1: Passengers App -->
+            <div class="bg-white border-2 border-blue-400 rounded-lg p-6 hover:shadow-xl transition">
+                <div class="w-20 h-20 bg-blue-500 rounded-lg mx-auto mb-4 flex items-center justify-center text-3xl">
+                    👥
+                </div>
+                <h4 class="text-xl font-bold text-gray-800 mb-3 text-center">Passengers App</h4>
+                <p class="text-gray-600 mb-4 text-center">Book rides, track buses, and manage your journeys</p>
+                <ul class="text-sm text-gray-600 mb-4 space-y-1">
+                    <li>✓ Book bus tickets online</li>
+                    <li>✓ Real-time bus tracking</li>
+                    <li>✓ Mobile Money payment</li>
+                    <li>✓ Trip history & receipts</li>
+                </ul>
+                <div class="flex gap-2 justify-center">
+                    <a href="#" class="bg-green-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-green-700 transition">
+                        Android APK
+                    </a>
+                    <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-blue-700 transition">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+            <!-- App 2: Bus Drivers App -->
+            <div class="bg-white border-2 border-blue-400 rounded-lg p-6 hover:shadow-xl transition">
+                <div class="w-20 h-20 bg-blue-500 rounded-lg mx-auto mb-4 flex items-center justify-center text-3xl">
+                    🚌
+                </div>
+                <h4 class="text-xl font-bold text-gray-800 mb-3 text-center">Bus Drivers App</h4>
+                <p class="text-gray-600 mb-4 text-center">Complete driver management and route navigation system</p>
+                <ul class="text-sm text-gray-600 mb-4 space-y-1">
+                    <li>✓ Trip & route management</li>
+                    <li>✓ GPS navigation</li>
+                    <li>✓ Earnings tracking</li>
+                    <li>✓ Passenger manifest</li>
+                </ul>
+                <div class="flex gap-2 justify-center">
+                    <a href="#" class="bg-green-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-green-700 transition">
+                        Android APK
+                    </a>
+                    <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-blue-700 transition">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+            <!-- App 3: Drop-off Point (DOP) App -->
+            <div class="bg-white border-2 border-blue-400 rounded-lg p-6 hover:shadow-xl transition">
+                <div class="w-20 h-20 bg-blue-500 rounded-lg mx-auto mb-4 flex items-center justify-center text-3xl">
+                    📍
+                </div>
+                <h4 class="text-xl font-bold text-gray-800 mb-3 text-center">Drop-off Point (DOP) App</h4>
+                <p class="text-gray-600 mb-4 text-center">Manage bus stops, routes, and passenger drop-off locations</p>
+                <ul class="text-sm text-gray-600 mb-4 space-y-1">
+                    <li>✓ Station management</li>
+                    <li>✓ Route optimization</li>
+                    <li>✓ Real-time location tracking</li>
+                    <li>✓ Analytics dashboard</li>
+                </ul>
+                <div class="flex gap-2 justify-center">
+                    <a href="#" class="bg-green-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-green-700 transition">
+                        Android APK
+                    </a>
+                    <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-blue-700 transition">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- App Deployment Info -->
+        <div class="mt-8 bg-blue-50 border-2 border-blue-400 rounded-lg p-6 text-center">
+            <h4 class="text-xl font-bold text-gray-800 mb-3">🚀 App Deployment & Implementation</h4>
+            <p class="text-gray-600 mb-4">Need help deploying our apps for your organization? We provide full implementation support including training and technical assistance.</p>
+            <a href="#contact" class="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+                Request Implementation Support
+            </a>
+        </div>
+    </section>
+
+    <!-- EV Management Hub -->
+    <section id="ev-hub" class="mx-10 mt-16">
+        <div class="text-center mb-10">
+            <h3 class="text-4xl font-bold text-gray-800 mb-3">EV Management Hub</h3>
+            <p class="text-lg text-gray-600">Comprehensive tools and resources for electric vehicle management</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <!-- EV Database -->
+            <div class="bg-green-50 border-2 border-green-600 rounded-lg p-8 hover:shadow-xl transition cursor-pointer">
+                <h4 class="text-2xl font-bold text-gray-800 mb-2">📊 EV Database</h4>
+                <p class="text-gray-600 mb-4">Browse 100+ EV models available in Africa with detailed specifications</p>
+                <a href="#" class="text-green-600 font-semibold hover:underline">Access Database →</a>
+            </div>
+
+            <!-- Charging Stations -->
+            <div class="bg-green-50 border-2 border-green-600 rounded-lg p-8 hover:shadow-xl transition cursor-pointer">
+                <h4 class="text-2xl font-bold text-gray-800 mb-2">📍 Charging Stations Directory</h4>
+                <p class="text-gray-600 mb-4">Find nearby EV charging stations with real-time availability</p>
+                <a href="#" class="text-green-600 font-semibold hover:underline">Find Stations →</a>
+            </div>
+
+            <!-- Case Studies -->
+            <div class="bg-green-50 border-2 border-green-600 rounded-lg p-8 hover:shadow-xl transition cursor-pointer">
+                <h4 class="text-2xl font-bold text-gray-800 mb-2">📖 EV Case Studies</h4>
+                <p class="text-gray-600 mb-4">Learn from real EV deployments across Africa</p>
+                <a href="#" class="text-green-600 font-semibold hover:underline">Read Case Studies →</a>
+            </div>
+
+            <!-- Maintenance & Safety -->
+            <div class="bg-green-50 border-2 border-green-600 rounded-lg p-8 hover:shadow-xl transition cursor-pointer">
+                <h4 class="text-2xl font-bold text-gray-800 mb-2">🔧 EV Maintenance & Safety</h4>
+                <p class="text-gray-600 mb-4">Comprehensive guides for EV maintenance and safety</p>
+                <a href="#" class="text-green-600 font-semibold hover:underline">View Guides →</a>
+            </div>
+
+            <!-- Carbon Calculator -->
+            <div class="bg-green-50 border-2 border-green-600 rounded-lg p-8 hover:shadow-xl transition cursor-pointer">
+                <h4 class="text-2xl font-bold text-gray-800 mb-2">🧮 Carbon Footprint Calculator</h4>
+                <p class="text-gray-600 mb-4">Calculate your vehicle's CO₂ emissions and savings</p>
+                <a href="#" class="text-green-600 font-semibold hover:underline">Calculate Now →</a>
+            </div>
+
+            <!-- Cost Comparison -->
+            <div class="bg-green-50 border-2 border-green-600 rounded-lg p-8 hover:shadow-xl transition cursor-pointer">
+                <h4 class="text-2xl font-bold text-gray-800 mb-2">💰 EV vs Fuel Cost Comparison</h4>
+                <p class="text-gray-600 mb-4">Compare running costs between EVs and fuel vehicles</p>
+                <a href="#" class="text-green-600 font-semibold hover:underline">Compare Costs →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="mx-10 mt-16">
+        <div class="text-center mb-10">
+            <h3 class="text-4xl font-bold text-gray-800 mb-3">Our Services</h3>
+            <p class="text-lg text-gray-600">Comprehensive solutions for sustainable transportation</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- Electric Vehicle Systems -->
+            <div class="bg-purple-50 border-2 border-purple-400 rounded-lg p-6 text-center hover:shadow-xl transition">
+                <div class="text-5xl mb-4">⚡</div>
+                <h4 class="text-xl font-bold text-gray-800 mb-3">Electric Vehicle Systems</h4>
+                <p class="text-gray-600 mb-4">Full EV integration and management solutions</p>
+                <span class="inline-block bg-purple-600 text-white px-4 py-2 rounded text-sm font-semibold">
+                    In Development
+                </span>
+            </div>
+
+            <!-- Vehicle Emission Services -->
+            <div class="bg-orange-50 border-2 border-orange-400 rounded-lg p-6 text-center hover:shadow-xl transition">
+                <div class="text-5xl mb-4">🌍</div>
+                <h4 class="text-xl font-bold text-gray-800 mb-3">Vehicle Emission & Carbon Services</h4>
+                <p class="text-gray-600 mb-4">Monitor and reduce your fleet's carbon footprint</p>
+                <a href="#" class="inline-block bg-orange-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-orange-700 transition">
+                    Learn More
+                </a>
+            </div>
+
+            <!-- Implementation Support -->
+            <div class="bg-teal-50 border-2 border-teal-400 rounded-lg p-6 text-center hover:shadow-xl transition">
+                <div class="text-5xl mb-4">🛠️</div>
+                <h4 class="text-xl font-bold text-gray-800 mb-3">App Deployment & Implementation</h4>
+                <p class="text-gray-600 mb-4">Professional deployment and training for your team</p>
+                <a href="#contact" class="inline-block bg-teal-600 text-white px-4 py-2 rounded text-sm font-semibold hover:bg-teal-700 transition">
+                    Get Started
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EV News Section -->
+    <section id="news" class="mx-10 mt-16">
+        <div class="text-center mb-10">
+            <h3 class="text-4xl font-bold text-gray-800 mb-3">⚡ Latest EV News</h3>
+            <p class="text-lg text-gray-600">Stay updated with the latest electric vehicle technology and global developments</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- News Item 1 -->
+            <div class="bg-white border-2 border-gray-300 rounded-lg overflow-hidden hover:shadow-xl transition">
+                <div class="bg-gray-200 h-48 flex items-center justify-center text-5xl">
+                    🚗
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-blue-600 bg-blue-100 px-3 py-1 rounded-full">Technology</span>
+                    <h4 class="text-lg font-bold text-gray-800 my-3">New EV Model Launches in Africa</h4>
+                    <p class="text-gray-600 text-sm mb-4">Latest electric vehicle models entering the African market with improved range and affordability...</p>
+                    <a href="#" class="text-blue-600 font-semibold text-sm hover:underline">Read More →</a>
+                </div>
+            </div>
+
+            <!-- News Item 2 -->
+            <div class="bg-white border-2 border-gray-300 rounded-lg overflow-hidden hover:shadow-xl transition">
+                <div class="bg-gray-200 h-48 flex items-center justify-center text-5xl">
+                    🔋
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-green-600 bg-green-100 px-3 py-1 rounded-full">Innovation</span>
+                    <h4 class="text-lg font-bold text-gray-800 my-3">Breakthrough in Battery Technology</h4>
+                    <p class="text-gray-600 text-sm mb-4">New solid-state batteries promise 1000km range and faster charging times...</p>
+                    <a href="#" class="text-blue-600 font-semibold text-sm hover:underline">Read More →</a>
+                </div>
+            </div>
+
+            <!-- News Item 3 -->
+            <div class="bg-white border-2 border-gray-300 rounded-lg overflow-hidden hover:shadow-xl transition">
+                <div class="bg-gray-200 h-48 flex items-center justify-center text-5xl">
+                    🌍
+                </div>
+                <div class="p-6">
+                    <span class="text-xs font-semibold text-purple-600 bg-purple-100 px-3 py-1 rounded-full">Global</span>
+                    <h4 class="text-lg font-bold text-gray-800 my-3">Ghana Expands Charging Network</h4>
+                    <p class="text-gray-600 text-sm mb-4">50 new fast-charging stations to be installed across major cities...</p>
+                    <a href="#" class="text-blue-600 font-semibold text-sm hover:underline">Read More →</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-8">
+            <a href="#" class="inline-block bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+                View All News →
+            </a>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="mx-10 mt-16">
+        <div class="text-center mb-10">
+            <h3 class="text-4xl font-bold text-gray-800 mb-3">Resources</h3>
+            <p class="text-lg text-gray-600">Learning materials and documentation</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            
+            <div class="bg-white border-2 border-gray-300 rounded-lg p-6 text-center hover:shadow-xl transition">
+                <div class="text-4xl mb-3">📚</div>
+                <h4 class="font-bold text-gray-800 mb-2">Tutorials</h4>
+                <p class="text-sm text-gray-600 mb-3">Step-by-step guides</p>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline">Browse →</a>
+            </div>
+
+            <div class="bg-white border-2 border-gray-300 rounded-lg p-6 text-center hover:shadow-xl transition">
+                <div class="text-4xl mb-3">❓</div>
+                <h4 class="font-bold text-gray-800 mb-2">FAQs</h4>
+                <p class="text-sm text-gray-600 mb-3">Common questions</p>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline">View →</a>
+            </div>
+
+            <div class="bg-white border-2 border-gray-300 rounded-lg p-6 text-center hover:shadow-xl transition">
+                <div class="text-4xl mb-3">📄</div>
+                <h4 class="font-bold text-gray-800 mb-2">Documentation</h4>
+                <p class="text-sm text-gray-600 mb-3">Technical docs</p>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline">Read →</a>
+            </div>
+
+            <div class="bg-white border-2 border-gray-300 rounded-lg p-6 text-center hover:shadow-xl transition">
+                <div class="text-4xl mb-3">🖼️</div>
+                <h4 class="font-bold text-gray-800 mb-2">Media Gallery</h4>
+                <p class="text-sm text-gray-600 mb-3">Photos & videos</p>
+                <a href="#" class="text-blue-600 font-semibold text-sm hover:underline">Explore →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white rounded-lg mx-10 my-16 p-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            
+            <!-- Contact Info -->
+            <div>
+                <h4 class="text-2xl font-bold mb-4">Contact Us</h4>
+                <p class="mb-3">📧 Email: info@veritransgh.com</p>
+                <p class="mb-3">📞 Phone: +233 XX XXX XXXX</p>
+                <p class="mb-3">🌐 Website: veritransgh.com</p>
+                <p class="mb-3">📍 Accra, Ghana</p>
+                <div class="mt-4">
+                    <a href="#" class="inline-block bg-blue-600 text-white px-6 py-2 rounded font-semibold hover:bg-blue-700 transition">
+                        Send Message
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h4 class="text-2xl font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#about" class="hover:text-blue-400 transition">About Us</a></li>
+                    <li><a href="#apps" class="hover:text-blue-400 transition">Products & Apps</a></li>
+                    <li><a href="#ev-hub" class="hover:text-blue-400 transition">EV Management Hub</a></li>
+                    <li><a href="#news" class="hover:text-blue-400 transition">EV News</a></li>
+                    <li><a href="#resources" class="hover:text-blue-400 transition">Resources</a></li>
+                    <li><a href="admin.html" class="hover:text-blue-400 transition">Admin Portal</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div>
+                <h4 class="text-2xl font-bold mb-4">Stay Updated</h4>
+                <p class="mb-4">Subscribe to our newsletter for the latest EV news and updates</p>
+                <div class="flex gap-2">
+                    <input type="email" placeholder="Your email" class="flex-1 px-4 py-2 rounded text-gray-800">
+                    <button class="bg-green-600 px-6 py-2 rounded font-semibold hover:bg-green-700 transition">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="border-t border-gray-600 pt-8 text-center">
+            <p class="mb-2 text-lg">© 2025 Verified Global E-Transport | veritransgh.com</p>
+            <p class="text-gray-400 italic">Empowering Africa's Electric Mobility Revolution</p>
+        </div>
+    </footer>
+
+</body>
+</html>
